@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICT Creates | Fine Art & Sculpture</title>
+    <meta name="description" content="ICT Creates - Original sculptures, paintings, and fine art by a multi-disciplinary studio.">
+    <style>
+        /* 1. UNIVERSAL STYLES & ACCESSIBILITY */
+        :root {
+            --primary: #1a1a1a;
+            --accent: #d4af37; /* Gold accent for trust/quality */
+            --bg: #ffffff;
+            --light-grey: #f4f4f4;
+            --text-main: #333333;
+        }
+
+        * { box-sizing: border-box; scroll-behavior: smooth; }
+        body { font-family: 'Helvetica Neue', Arial, sans-serif; margin: 0; color: var(--text-main); line-height: 1.6; }
+        img { max-width: 100%; height: auto; display: block; border-radius: 4px; }
+        .container { padding: 0 5%; }
+
+        /* 2. NAVIGATION */
+        nav { 
+            display: flex; justify-content: space-between; align-items: center; 
+            padding: 1rem 5%; background: white; border-bottom: 1px solid #eee;
+            position: sticky; top: 0; z-index: 1000;
+        }
+        .logo { font-size: 1.5rem; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; }
+        .nav-links a { margin-left: 15px; text-decoration: none; color: var(--text-main); font-size: 0.8rem; text-transform: uppercase; }
+
+        /* 3. HERO SECTION (Visual Impact) */
+        #hero { 
+            height: 80vh; background: #222; color: white; 
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+            text-align: center; background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1554188248-986adbb73be4?auto=format&fit=crop&w=1200&q=80');
+            background-size: cover; background-position: center;
+        }
+        #hero h1 { font-size: 3.5rem; margin: 0; }
+
+        /* 4. GALLERY/PORTFOLIO */
+        .section-title { text-align: center; padding: 50px 0 20px; font-size: 2rem; text-transform: uppercase; }
+        .gallery-grid { 
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 25px; padding-bottom: 50px; 
+        }
+        .art-card { border: 1px solid #eee; padding: 15px; transition: 0.3s; background: white; }
+        .art-card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .price { font-weight: bold; color: var(--accent); }
+
+        /* 5. ABOUT & STORYTELLING */
+        #about { background: var(--light-grey); padding: 80px 5%; display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+        @media (max-width: 768px) { #about { grid-template-columns: 1fr; } #hero h1 { font-size: 2.2rem; } }
+
+        /* 6. CONTACT FORM & NEWSLETTER */
+        .contact-flex { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding: 50px 0; }
+        input, textarea { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ccc; border-radius: 4px; }
+        .btn { background: var(--primary); color: white; padding: 15px 30px; border: none; cursor: pointer; text-transform: uppercase; font-weight: bold; }
+        .btn:hover { background: var(--accent); }
+
+        /* 7. TRUST & FOOTER */
+        .testimonials { background: #fafafa; padding: 50px 5%; text-align: center; font-style: italic; }
+        footer { background: var(--primary); color: white; padding: 40px 5%; text-align: center; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">ICT Creates</div>
+        <div class="nav-links">
+            <a href="#hero">Home</a>
+            <a href="#portfolio">Work</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header id="hero">
+        <h1>ICT Creates</h1>
+        <p>Sculpture • Painting • Printmaking</p>
+        <a href="#portfolio" class="btn">View Collection</a>
+    </header>
+
+    <section class="container" id="portfolio">
+        <h2 class="section-title">The Gallery</h2>
+        <div class="gallery-grid">
+            <div class="art-card">
+                <img src="https://via.placeholder.com/400x500" alt="Title of Sculpture - Bronze and Stone">
+                <h3>Vessel of Thought</h3>
+                <p><em>Dimensions: 24 x 12 x 12 in</em></p>
+                <p>An exploration of mental space using bronze casting.</p>
+                <p class="price">$1,200</p>
+                <button class="btn" style="padding: 5px 15px; font-size: 0.7rem;">Inquire to Buy</button>
+            </div>
+            <div class="art-card">
+                <img src="https://via.placeholder.com/400x500" alt="Modern Painting - Abstract">
+                <h3>Fluidity No. 4</h3>
+                <p><em>Dimensions: 36 x 36 in</em></p>
+                <p>Acrylic on Canvas. Part of the 'Flow' series.</p>
+                <p class="price">$850</p>
+                <button class="btn" style="padding: 5px 15px; font-size: 0.7rem;">Inquire to Buy</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div>
+            <h2>My Artistic Journey</h2>
+            <p>I began ICT Creates to bridge the gap between raw material and human emotion. My work is influenced by the textures of the natural world and the precision of modern design.</p>
+            <h3>Creative Vision</h3>
+            <p>"To create forms that demand a pause in a fast-moving world."</p>
+        </div>
+        <img src="https://via.placeholder.com/500x400" alt="Artist at work in studio">
+    </section>
+
+    <section class="testimonials">
+        <p>"A master of texture. The sculpture we purchased from ICT Creates transformed our living space."</p>
+        <p><strong>— Private Collector, New York</strong></p>
+    </section>
+
+    <section class="container" id="contact">
+        <div class="contact-flex">
+            <div>
+                <h2>Work With Me</h2>
+                <p>For commissions, exhibitions, or studio visits, please reach out.</p>
+                <form>
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea rows="5" placeholder="Tell me about your project..."></textarea>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+            <div style="background: #fdfdfd; padding: 30px; border: 1px dashed #ccc;">
+                <h2>Newsletter</h2>
+                <p>Join the list for early access to new collections and exhibition invites.</p>
+                <input type="email" placeholder="Email Address">
+                <button class="btn">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 ICT Creates Studio. All Rights Reserved.</p>
+        <p><a href="#" style="color:white;">Privacy Policy</a> | <a href="#" style="color:white;">Terms of Service</a></p>
+        <p>Accessibility: This site is designed for high-contrast readability.</p>
+    </footer>
+
+</body>
+</html>
